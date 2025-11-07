@@ -1,117 +1,100 @@
-# 🚗 Gestión de Vehículos y Motos — App Web React
+# VEHICULOFRONT
+ESTA ES MI PROYECTO DE LA APP DE VEHICULOS FRONT
+🚘 Sistema de Gestión de Vehículos
 
-**Proyecto académico** desarrollado como resultado del proceso de enseñanza–aprendizaje en **React.js** y **JavaScript moderno (ES6+)**.  
-Esta aplicación web permite **gestionar vehículos y motos** mediante operaciones **CRUD (Crear, Leer, Actualizar y Eliminar)**, integrando componentes modulares, consumo de APIs REST, y uso de librerías populares de UI.
+🌐 Aplicación web moderna para la gestión de vehículos, desarrollada por Alejandro Benítez.
+Permite registrar, visualizar, actualizar y eliminar información de vehículos de forma dinámica y ordenada.
 
----
+Este documento explica la estructura del código, el paso a paso para ejecutar el proyecto, y la manera de agregar evidencias de funcionamiento de la aplicación.
 
-## 🧠 Objetivo del proyecto
+🧩 Tecnologías utilizadas
 
-El propósito de este proyecto es aplicar los conceptos fundamentales de **React.js**, tales como:
-- Componentización y reutilización de código.  
-- Manejo de estado con *hooks* (`useState`, `useEffect`, `useRef`, `useImperativeHandle`).  
-- Comunicación con APIs REST mediante `fetch`.  
-- Integración con Bootstrap y SweetAlert2.  
-- Envío de archivos e imágenes mediante `FormData`.  
+Tipo	Tecnología
 
-Además, se busca que los estudiantes experimenten un flujo de desarrollo **profesional** utilizando **buenas prácticas de estructura y modularidad** en proyectos React.
+Lenguaje principal	JavaScript (ES6+)
 
----
+Framework / Librería	React.js
 
-## 🧩 Características principales
+Bundler	Vite
 
-✅ CRUD completo de **Vehículos** y **Motos**.  
-✅ Interfaz amigable basada en **React-Bootstrap**.  
-✅ **Modales dinámicos** para agregar y editar registros.  
-✅ **Gestión de imágenes** para cada elemento.  
-✅ Confirmaciones y alertas con **SweetAlert2**.  
-✅ Código organizado en **componentes reutilizables**.  
-✅ Conexión a un **backend REST API** (por defecto en `http://localhost:8080/api`).
+Estilos	CSS3 / TailwindCSS
 
----
+Gestión de dependencias	npm
 
-## ⚙️ Tecnologías utilizadas
+Control de versiones	Git + GitHub
 
-| Tecnología | Descripción |
-|-------------|--------------|
-| **React.js (Vite)** | Framework de UI basado en componentes. |
-| **Bootstrap 5 / React-Bootstrap** | Estilos y componentes responsivos. |
-| **SweetAlert2** | Alertas personalizadas y modales de confirmación. |
-| **Fetch API** | Comunicación HTTP con el backend. |
-| **JavaScript (ES6+)** | Lógica del cliente. |
-| **FormData** | Manejo de formularios y subida de imágenes. |
+📁 Estructura del proyecto
 
----
+/vehiculos-front/
+├── public/ → Archivos estáticos (favicon, index.html)
+├── src/
+│ ├── assets/ → Imágenes e íconos
+│ ├── components/ → Componentes reutilizables (Navbar, Formulario, TablaVehículos, etc.)
+│ ├── pages/ → Vistas principales (Home, Vehículos, Registro, etc.)
+│ ├── services/ → Conexión con API (GET, POST, PUT, DELETE)
+│ ├── App.jsx → Estructura principal de la aplicación
+│ ├── main.jsx → Punto de entrada (monta la app en el DOM)
+│ └── index.css → Estilos globales
+├── package.json → Dependencias y scripts
+├── vite.config.js → Configuración del entorno
+└── README.md → Este documento
 
-## 📁 Estructura del proyecto
+📘 Principales componentes:
 
-src/
-├── components/
-│ ├── AlertMessage.js # Manejador centralizado de alertas
-│ ├── ItemForm.jsx # Formulario para crear/editar ítems
-│ ├── ItemList.jsx # Lista dinámica de ítems (vehículos/motos)
-│ └── ItemModal.jsx # Modal que contiene el formulario
-│
-├── App.jsx # Componente principal con tabs para Vehículos y Motos
-├── main.jsx # Punto de entrada de la aplicación
-└── index.css # Estilos globales
+FormularioVehiculo.jsx → Formulario para agregar o editar información de un vehículo.
 
----
+TablaVehiculos.jsx → Tabla dinámica con todos los vehículos registrados.
 
-## 🖥️ Vista general
+🧠 Funcionalidades principales
 
-Al ejecutar la aplicación, se muestra una interfaz con **dos pestañas principales**:
+Funcionalidad	Descripción
 
-- **Vehículos** 🚘  
-- **Motos** 🏍️  
+📋 Listar vehículos	Muestra todos los vehículos registrados en el sistema.
 
-Cada pestaña permite:
-- Visualizar los registros existentes.  
-- Agregar un nuevo elemento mediante un **modal dinámico**.  
-- Editar o eliminar registros con **alertas de confirmación**.  
+➕ Registrar vehículo	Permite agregar un nuevo vehículo a la base de datos.
 
----
+✏️ Editar vehículo	Modifica los datos de un vehículo existente.
 
-## 🔌 Configuración y ejecución
+❌ Eliminar vehículo	Elimina un vehículo del registro.
 
-### 1️⃣ Clonar el repositorio
+🔍 Buscar vehículo	Busca por placa, marca o modelo.
 
-git clone https://github.com/DanielDev87/vehiculos-front.git
-cd react-vehiculos-motos-crud
+Todas las funciones se comunican con un backend mediante peticiones REST (GET, POST, PUT, DELETE).
 
-### 2️⃣ Instalar dependencias
-npm install
+EVIDENCIAS DE FUNCIONAMIENTO 
+CREAR UN VEHICULO 
+<img width="1919" height="1079" alt="Captura de pantalla 2025-11-06 104319" src="https://github.com/user-attachments/assets/9d646763-fe30-488c-8470-f5cdad6bfb09" />
 
-### 3️⃣ Ejecutar la aplicación
-npm run dev
+LISTAR TODOS LOS VEHICULOS 
 
-### 4️⃣ Configurar el backend
-La app se comunica con una API REST disponible en:
-http://localhost:8080/api/
+<img width="1919" height="1079" alt="Captura de pantalla 2025-11-06 104826" src="https://github.com/user-attachments/assets/430ad7f6-629a-4223-9ed8-84a8f196f101" />
 
-## Asegúrate de tener disponibles los siguientes endpoints:
-- GET /api/vehiculos
-- POST /api/vehiculos
-- PUT /api/vehiculos/{id}
-- DELETE /api/vehiculos/{id}
+EDITAR UN VEHICULO 
 
-- GET /api/motos
-- POST /api/motos
-- PUT /api/motos/{id}
-- DELETE /api/motos/{id}
+<img width="1918" height="1079" alt="Captura de pantalla 2025-11-06 105616(1)(1)" src="https://github.com/user-attachments/assets/1c5f0844-82ae-4207-828e-644ba9520e80" />
 
-Cada registro puede incluir una imagen asociada al vehículo o moto.
+ELIMINAR UN VEHICULO 
 
-### 🧠 Componentes destacados
-- ItemList.jsx
-Gestiona la visualización de listas y la comunicación con el backend.
-Permite editar y eliminar elementos con confirmaciones visuales.
-- ItemModal.jsx
-Componente reutilizable para abrir un modal con el formulario (ItemForm).
-- ItemForm.jsx
-Formulario dinámico con validaciones y soporte de imágenes.
-- AlertMessage.js
-Función centralizada para mostrar alertas usando SweetAlert2.
+<img width="1919" height="1077" alt="Captura de pantalla 2025-11-06 105630" src="https://github.com/user-attachments/assets/058331ec-25a5-43ef-8d80-3070eb1defe9" />
 
-### 📜 Licencia
-Este proyecto se distribuye bajo licencia MIT, por lo que puede ser reutilizado con fines educativos y de aprendizaje, citando su fuente original.
+CREAR UNA MOTO 
+
+<img width="1918" height="1079" alt="Captura de pantalla 2025-11-06 104928" src="https://github.com/user-attachments/assets/6be69b3f-82f5-40b3-b805-249333fff95d" />
+
+LISTAR TODAS LAS MOTOS 
+
+<img width="1912" height="1078" alt="Captura de pantalla 2025-11-06 105139" src="https://github.com/user-attachments/assets/7576b91f-a56c-44a5-abf1-b1fd2489c718" />
+
+EDITAR UNA MOTO
+
+<img width="1905" height="1075" alt="Captura de pantalla 2025-11-06 105504(1)(1)" src="https://github.com/user-attachments/assets/5e3582fa-c6d1-4e57-a673-752d1d399ee2" />
+
+ELIMINAR UNA MOTO 
+
+<img width="1918" height="1079" alt="Captura de pantalla 2025-11-06 105542" src="https://github.com/user-attachments/assets/07d5f17b-bb26-4559-8167-2a847bf781b4" />
+
+
+
+👨‍💻 Autor 
+
+Desarrollado por: Alejandro Benítez
